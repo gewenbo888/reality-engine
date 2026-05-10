@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reality Engine · 现实引擎 — Six lanes of the future, simulated</title>
+
+<meta name="description" content="Reality Engine simulates plausible geopolitical, economic, technological, societal, climate, and information futures across six lanes — and is honest about the variance the genre usually hides.">
+<meta name="keywords" content="future simulation, geopolitics, scenario planning, AI, intelligence dashboard, civilization, 未来模拟, 现实引擎">
+<meta name="author" content="Gewenbo">
+<link rel="canonical" href="https://reality-engine.psyverse.fun/">
+<link rel="alternate" hreflang="en" href="https://reality-engine.psyverse.fun/">
+<link rel="alternate" hreflang="zh-CN" href="https://reality-engine.psyverse.fun/">
+<link rel="alternate" hreflang="x-default" href="https://reality-engine.psyverse.fun/">
+<meta property="og:title" content="Reality Engine — Six lanes of the future, simulated">
+<meta property="og:description" content="Six lanes × five regions × three horizons. An intelligence-grade scenario generator.">
+<meta property="og:url" content="https://reality-engine.psyverse.fun/">
+<meta property="og:site_name" content="Psyverse">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Reality Engine">
+<meta name="twitter:description" content="Six lanes of the future, simulated.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#5fdcff">
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230e131c'/><circle cx='16' cy='16' r='9' fill='none' stroke='%235fdcff' stroke-width='1.4'/><circle cx='16' cy='16' r='2.5' fill='%235fdcff'/></svg>">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&family=Sora:wght@400;500&family=Noto+Sans+SC:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+
+<script src="https://analytics-dashboard-two-blue.vercel.app/tracker.js" defer></script>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-name">
+        <span lang="en">Reality Engine</span>
+        <span lang="zh">现实引擎</span>
+      </span>
+    </a>
+    <div class="nav-links">
+      <a href="#lanes"><span lang="en">Lanes</span><span lang="zh">车道</span></a>
+      <a href="#scenario"><span lang="en">Scenario</span><span lang="zh">情境</span></a>
+      <a href="#stack"><span lang="en">Stack</span><span lang="zh">堆栈</span></a>
+      <a href="#read"><span lang="en">Reader</span><span lang="zh">读取</span></a>
+    </div>
+    <div class="nav-ctrl">
+      <button class="btn" id="lang-btn">EN</button>
+      <button class="btn" id="theme-btn">◐</button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow"><span lang="en">Six Lanes · Five Regions · Three Horizons</span><span lang="zh">六车道 · 五地区 · 三时间视野</span></div>
+      <h1 class="display">
+        <span lang="en">A future is not a forecast. <em>It is a coupled system whose variance the genre keeps hiding.</em></span>
+        <span lang="zh">未来不是预测。<em>它是一个耦合系统，类型一直在隐藏其方差。</em></span>
+      </h1>
+      <p class="lede">
+        <span lang="en">Reality Engine runs six coupled simulation lanes — geopolitics, economics, technology, society, climate, information — across five regions and three horizons. The output is a scenario, not a prediction; what makes it useful is the explicit variance band, the explicit coupling map, and the refusal to hide the assumptions inside dramatic prose.</span>
+        <span lang="zh">现实引擎跑六条耦合的模拟车道——地缘政治、经济、技术、社会、气候、信息——跨五个地区与三个时间视野。输出是情境，不是预测；让它有用的是显式的方差带、显式的耦合图，以及拒绝把假设藏在戏剧化散文里。</span>
+      </p>
+      <div class="tags">
+        <span class="tag">six lanes</span>
+        <span class="tag">scenario generator</span>
+        <span class="tag">variance band</span>
+        <span class="tag">EN · 中文</span>
+      </div>
+    </div>
+    <div class="hero-viz" id="hero-viz"></div>
+  </div>
+</header>
+
+<section id="lanes">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-tag">R1 · Six Simulation Lanes</div>
+      <h2><span lang="en">Six lanes. <em>Each runs at its own clock; the coupling is where surprise lives.</em></span><span lang="zh">六条车道。<em>每条跑自己的时钟；耦合处才有意外。</em></span></h2>
+      <p class="sec-lede"><span lang="en">Most forecasting fails at the coupling, not at any single lane. The geopolitics lane is reasonably well modelled; so is the economics lane; what is poorly modelled is the way one updates the other when neither expected to.</span><span lang="zh">多数预测在耦合处失败，不在任何单一车道。地缘政治车道建模相对良好；经济车道亦然；建模不佳的是当一者意外更新另一者时所发生的事。</span></p>
+    </div>
+    <div class="grid c3" id="lanes-grid"></div>
+  </div>
+</section>
+
+<section id="scenario">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-tag">R2 · Scenario Generator</div>
+      <h2><span lang="en">Pick a driver. Pick a region. Pick a horizon. <em>Get a scenario, not a prediction.</em></span><span lang="zh">挑驱动力、地区、时间视野。<em>得到情境，不是预测。</em></span></h2>
+      <p class="sec-lede"><span lang="en">6 drivers × 5 regions × 3 horizons = 90 templated scenarios. Each output names the central trajectory, the variance band, the upside surprise, and the failure mode. Honesty: this is a templated narrative engine, not a frontier model.</span><span lang="zh">6 个驱动力 × 5 个地区 × 3 个时间视野 = 90 种模板化情境。每个输出命名中心轨迹、方差带、向上意外，与失败模式。坦诚：这是一台模板化叙事引擎，不是前沿模型。</span></p>
+    </div>
+    <div class="scenario-gen">
+      <div class="controls">
+        <div>
+          <label><span lang="en">Driver</span><span lang="zh">驱动力</span></label>
+          <select id="g-driver">
+            <option value="ai" selected>AI capability acceleration</option>
+            <option value="energy">Energy regime change</option>
+            <option value="demographic">Demographic inversion</option>
+            <option value="conflict">State-on-state conflict</option>
+            <option value="capital">Capital-flow rebalancing</option>
+            <option value="climate">Climate threshold cross</option>
+          </select>
+        </div>
+        <div>
+          <label><span lang="en">Region</span><span lang="zh">地区</span></label>
+          <select id="g-region">
+            <option value="us" selected>United States</option>
+            <option value="cn">China</option>
+            <option value="eu">European Union</option>
+            <option value="india">India</option>
+            <option value="rog">Rest-of-globe</option>
+          </select>
+        </div>
+        <div>
+          <label><span lang="en">Horizon</span><span lang="zh">时间视野</span></label>
+          <select id="g-horizon">
+            <option value="t3" selected>3 years</option>
+            <option value="t10">10 years</option>
+            <option value="t30">30 years</option>
+          </select>
+        </div>
+      </div>
+      <button class="go" id="gen-go"><span lang="en">Run scenario</span><span lang="zh">运行情境</span></button>
+      <div class="gen-out" id="gen-out"></div>
+    </div>
+  </div>
+</section>
+
+<section id="stack">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-tag">R3 · Coupling Stack</div>
+      <h2><span lang="en">Six lanes, ranked by clock speed. <em>The slow lanes set the limits; the fast lanes set the surprises.</em></span><span lang="zh">六车道，按时钟速度排序。<em>慢车道设定限制，快车道设定意外。</em></span></h2>
+      <p class="sec-lede"><span lang="en">From bottom (climate, decade-scale) to top (information, day-scale). Most popular forecasting overweights the top of the stack and underweights the bottom; honest forecasting treats the slow layers as the binding constraint.</span><span lang="zh">自下（气候，十年级）至上（信息，日级）。多数大众预测过度加权堆栈顶部，低估底部；诚实的预测把慢层视为约束性约束。</span></p>
+    </div>
+    <div class="stack-viz">
+      <svg id="stack-svg" viewBox="0 0 880 360"></svg>
+    </div>
+  </div>
+</section>
+
+<section id="read">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-tag">R4 · Reader</div>
+      <h2><span lang="en">Five canned probes plus a free-text fallback.</span><span lang="zh">五个预设探针 + 自由文本回退。</span></h2>
+    </div>
+    <div class="mirror-wrap">
+      <div class="prompt-grid" id="prompt-grid"></div>
+      <div class="mirror-input">
+        <textarea id="mirror-input" placeholder="e.g. 'How should I read AI capability forecasts that all say the same thing?'"></textarea>
+        <button id="mirror-go"><span lang="en">Read</span><span lang="zh">读取</span></button>
+      </div>
+      <div class="mirror-out" id="mirror-out"></div>
+    </div>
+  </div>
+</section>
+
+<section id="rails">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-tag">R5 · Guardrails</div>
+      <h2><span lang="en">What this engine refuses to pretend.</span><span lang="zh">本引擎拒绝伪装的事。</span></h2>
+    </div>
+    <div class="rails">
+      <h3><span lang="en">Five things Reality Engine will not do.</span><span lang="zh">现实引擎不会做的五件事。</span></h3>
+      <ul>
+        <li><span lang="en"><strong>No predictions.</strong> The engine produces scenarios with explicit variance bands. Anyone who quotes a number from this site as a "Reality Engine prediction" is misreading; we do not predict.</span><span lang="zh"><strong>不做预测。</strong>引擎产出带显式方差带的情境。任何引用本站数字作"现实引擎预测"的人都是误读；我们不预测。</span></li>
+        <li><span lang="en"><strong>No single-narrative futures.</strong> Most futurism is a single dramatic story. The engine outputs a central trajectory, an upside, a downside, and a failure mode for every scenario. The variance is the product; the central case alone is not.</span><span lang="zh"><strong>不做单一叙事的未来。</strong>多数未来主义是单一戏剧故事。引擎为每个情境输出中心轨迹、向上意外、向下风险、失败模式。方差才是产品；仅中心情况不是。</span></li>
+        <li><span lang="en"><strong>No investment advice.</strong> This engine is descriptive of structure, not prescriptive of position. People who use it as one will lose money.</span><span lang="zh"><strong>不提供投资建议。</strong>本引擎描述结构，不开仓位处方。把它当作后者使用的人会损失金钱。</span></li>
+        <li><span lang="en"><strong>No partisan ratification.</strong> The engine refuses to produce scenarios calibrated to flatter a specific political prior. Honest scenarios uncomfortable to all sides are preferred over comforting scenarios that ratify one.</span><span lang="zh"><strong>不做党派批准。</strong>引擎拒绝产出迎合某特定政治先验的情境。让所有方都不适的诚实情境，优于批准某一方的安慰情境。</span></li>
+        <li><span lang="en"><strong>No infinite-AI-generation slop.</strong> 90 templated scenarios + 5 canned probes + 1 heuristic fallback is better discipline than infinite plausible-sounding LLM forecasts.</span><span lang="zh"><strong>不做无限 AI 生成的污水。</strong>90 个模板化情境 + 5 个预设探针 + 1 个启发式回退，比无穷个貌似合理的 LLM 预测是更好的纪律。</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div>
+    <span lang="en">Reality Engine · part of the </span>
+    <span lang="zh">现实引擎 · </span>
+    <a href="https://psyverse.fun">Psyverse</a>
+    <span lang="en"> portfolio by </span>
+    <span lang="zh"> 投资组合的一部分 · 作者：</span>
+    <a href="https://psyverse.fun">Gewenbo</a>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
